@@ -4,7 +4,7 @@ const pool = mysql.createPool({
     host: 'localhost',
     database: 'blog',
     user: 'root',
-    password: 'mysqlki89'
+    password: '********'
 });
 
 module.exports = pool;
